@@ -1,0 +1,20 @@
+{
+  "name": "portion",
+  "package": "portion",
+  "version": "1.0.0",
+  "title": "مكتبة portion — مكتبة portion للغة APL للغة APL",
+  "description": "مكتبة portion للغة APL. كلمات عربية للغة APL تلف حزمة portion.",
+  "entry": "portion_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "portion"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "portion"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-portion"
+}
