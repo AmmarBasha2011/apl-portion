@@ -3,7 +3,7 @@
  "package": "portion",
  "version": "1.0.0",
  "title": "مكتبة portion للغة APL",
- "description": "مكتبة portion للغة APL. كلمات عربية للغة APL تلف حزمة portion.",
+ "description": "فواصل الأعداد والعمليات عليها بأسماء عربية: الاتحاد والتقاطع والتكرار.",
  "entry": "portion_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
